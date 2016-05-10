@@ -4,6 +4,9 @@ You can know:
 >coffee
 
 code  `pattern `:
-    
-if else
-    
+
+    if (isAwesome){
+      return true
+    }
+
+GitHub 
